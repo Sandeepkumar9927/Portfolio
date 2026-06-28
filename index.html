@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sandeep Kumar | Professional Portfolio. B.Tech Computer Science student at GLA University. Full-Stack Developer specializing in Node.js, Express.js, React.js, and MongoDB.">
+    <meta name="keywords" content="Sandeep Kumar, Portfolio, Software Engineer, Full-Stack Developer, B.Tech GLA University, Web Developer India, AI Invoice Generator, The Hungry Table">
+    <meta name="author" content="Sandeep Kumar">
+    <meta property="og:title" content="Sandeep Kumar | Professional Portfolio">
+    <meta property="og:description" content="Explore the projects, skills, and experience of Sandeep Kumar, a Full-Stack Developer and B.Tech CS Student.">
+    <meta property="og:image" content="assets/profile.png">
+    <meta property="og:type" content="website">
+    <title>Sandeep Kumar | Portfolio | Full-Stack Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header" id="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Sandeep<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="navbar" id="main-navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link" id="link-experience">Education & Experience</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="assets/resume.pdf" class="btn btn-outline btn-sm" id="btn-download-resume-nav" download="Sandeep_Kumar_Resume.pdf">
+                    <i class="fa-solid fa-download"></i> Resume
+                </a>
+                <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container scroll-reveal">
+                        <span class="badge" id="hero-badge"><span class="badge-dot"></span> Open to Internships & Roles</span>
+                    </div>
+                    <h1 class="hero-title scroll-reveal">
+                        Hi, I'm <span class="text-gradient">Sandeep Kumar</span>
+                    </h1>
+                    <h2 class="hero-subtitle scroll-reveal" id="hero-dynamic-subtitle">
+                        I am a <span class="typed-text" id="typed-target"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-description scroll-reveal">
+                        A passionate Computer Science & Engineering undergraduate student specializing in full-stack web development. Equipped with solid backend expertise, problem-solving skills, and a drive to build scalable web architectures and AI-integrated systems.
+                    </p>
+                    <div class="hero-ctas scroll-reveal">
+                        <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+                            View My Work <i class="fa-solid fa-arrow-right icon-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">
+                            Let's Connect
+                        </a>
+                    </div>
+                    <div class="hero-socials scroll-reveal">
+                        <span class="socials-label">Connect with me:</span>
+                        <div class="socials-links">
+                            <a href="https://www.linkedin.com/in/sandeep-kumar-2b46282b4/" target="_blank" rel="noopener" class="social-icon-link" id="social-linkedin" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/Sandeepkumar9927" target="_blank" rel="noopener" class="social-icon-link" id="social-github" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="mailto:sandeep.kumar_cs23@gla.ac.in" class="social-icon-link" id="social-email" aria-label="Send Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                            <a href="tel:+916395533016" class="social-icon-link" id="social-phone" aria-label="Call Me">
+                                <i class="fa-solid fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper scroll-reveal">
+                    <div class="profile-frame">
+                        <div class="profile-glow"></div>
+                        <div class="profile-img-container">
+                            <img src="assets/profile.png" alt="Sandeep Kumar" class="profile-img" id="img-profile-hero">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" id="hero-scroll-btn">
+                <a href="#about" class="scroll-dot" aria-label="Scroll to About Me">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">My Background & Journey</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info scroll-reveal">
+                        <p class="about-text">
+                            I am currently pursuing my <strong>Bachelor of Technology in Computer Science & Engineering</strong> at <strong>GLA University, Mathura</strong> (expected graduation: June 2027). My tech journey started with learning fundamental web languages, which quickly evolved into an enthusiasm for backend engineering, databases, and machine learning.
+                        </p>
+                        <p class="about-text">
+                            I enjoy building systems that bridge complex server logic with smooth user experiences. Through my academic courses, training, and team projects, I have developed structured problem-solving habits and a collaborative design-first approach.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-card">
+                                <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <div class="highlight-content">
+                                    <h3>B.Tech Undergrad</h3>
+                                    <p>GLA University (2023-2027)</p>
+                                </div>
+                            </div>
+                            <div class="highlight-card">
+                                <div class="highlight-icon"><i class="fa-solid fa-code"></i></div>
+                                <div class="highlight-content">
+                                    <h3>Full-Stack Dev</h3>
+                                    <p>React, Node, Express, MongoDB</p>
+                                </div>
+                            </div>
+                            <div class="highlight-card">
+                                <div class="highlight-icon"><i class="fa-solid fa-brain"></i></div>
+                                <div class="highlight-content">
+                                    <h3>Problem Solver</h3>
+                                    <p>Data Structures & Algorithms</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-education scroll-reveal">
+                        <h3 class="subsection-title"><i class="fa-solid fa-book-bookmark text-gradient-icon"></i> Education</h3>
+                        <div class="education-list">
+                            <div class="education-item">
+                                <div class="education-marker"></div>
+                                <div class="education-details">
+                                    <span class="education-date">2023 - 2027</span>
+                                    <h4>Bachelor of Technology in Computer Science</h4>
+                                    <h5>GLA University, Mathura</h5>
+                                    <div class="education-score">Score: <strong>69.6%</strong></div>
+                                </div>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-marker"></div>
+                                <div class="education-details">
+                                    <span class="education-date">2021 - 2023</span>
+                                    <h4>Intermediate (Class XII)</h4>
+                                    <h5>Colonel's Brightland Public School, Agra</h5>
+                                    <div class="education-score">Score: <strong>61.2%</strong></div>
+                                </div>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-marker"></div>
+                                <div class="education-details">
+                                    <span class="education-date">2019 - 2021</span>
+                                    <h4>High School (Class X)</h4>
+                                    <h5>Colonel's Brightland Public School, Agra</h5>
+                                    <div class="education-score">Score: <strong>83.8%</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Skills</span>
+                    <h2 class="section-title">My Technical Toolkit</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category-card scroll-reveal" id="skill-card-languages">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="fa-solid fa-terminal"></i></div>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-tag">Java</div>
+                            <div class="skill-tag">JavaScript</div>
+                            <div class="skill-tag">SQL</div>
+                            <div class="skill-tag">HTML5</div>
+                            <div class="skill-tag">CSS3</div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks -->
+                    <div class="skill-category-card scroll-reveal" id="skill-card-frameworks">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="fa-solid fa-cubes"></i></div>
+                            <h3>Frameworks & Libraries</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-tag">React.js</div>
+                            <div class="skill-tag">Node.js</div>
+                            <div class="skill-tag">Express.js</div>
+                            <div class="skill-tag">REST APIs</div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category-card scroll-reveal" id="skill-card-databases">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="fa-solid fa-database"></i></div>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-tag">MongoDB</div>
+                            <div class="skill-tag">MySQL</div>
+                            <div class="skill-tag">Relational DBs</div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category-card scroll-reveal" id="skill-card-tools">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="fa-solid fa-sliders"></i></div>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-tag">Git</div>
+                            <div class="skill-tag">GitHub</div>
+                            <div class="skill-tag">Postman</div>
+                            <div class="skill-tag">Vercel</div>
+                            <div class="skill-tag">Netlify</div>
+                            <div class="skill-tag">Render</div>
+                        </div>
+                    </div>
+
+                    <!-- Concepts -->
+                    <div class="skill-category-card scroll-reveal" id="skill-card-concepts">
+                        <div class="category-header">
+                            <div class="category-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <h3>Concepts & Soft Skills</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-tag">Data Structures & Algorithms</div>
+                            <div class="skill-tag">Problem Solving</div>
+                            <div class="skill-tag">Team Collaboration</div>
+                            <div class="skill-tag">Leadership</div>
+                            <div class="skill-tag">Effective Communication</div>
+                            <div class="skill-tag">Interpersonal Skills</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Achievements Timeline Section -->
+        <section class="experience-section section-padding" id="experience">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Timeline</span>
+                    <h2 class="section-title">Training & Achievements</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <!-- Training Item -->
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-badge">Training</span>
+                                <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> June 2025 – July 2025</span>
+                                <h3>Job Oriented Value-Added Course</h3>
+                                <h4>GLA University, Mathura (Trainee)</h4>
+                                <p class="timeline-text">
+                                    Participated in an intensive, hands-on industrial training program. Focused on software engineering fundamentals and web technologies.
+                                </p>
+                                <ul class="timeline-bullets">
+                                    <li>Mastered core concepts of HTML, CSS, and modern JavaScript.</li>
+                                    <li>Built and deployed <strong>"The Hungry Table"</strong>, a responsive web app from scratch, implementing DOM manipulation and CSS layout configurations.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications & Achievements -->
+                    <div class="timeline-item right scroll-reveal">
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-badge success">Credential</span>
+                                <span class="timeline-date"><i class="fa-solid fa-award"></i> Professional Achievement</span>
+                                <h3>Machine Learning & Mobile Development</h3>
+                                <h4>Industry Certifications</h4>
+                                <ul class="achievement-list">
+                                    <li>
+                                        <div class="ach-icon"><i class="fa-solid fa-circle-check text-blue"></i></div>
+                                        <div class="ach-text"><strong>Certified in Machine Learning</strong> by Infosys Springboard, validating baseline model building and data evaluation skills.</div>
+                                    </li>
+                                    <li>
+                                        <div class="ach-icon"><i class="fa-solid fa-circle-check text-purple"></i></div>
+                                        <div class="ach-text">Earned the <strong>Certificate of Excellence in Flutter</strong> from Cisco thingQbator & NASSCOM Foundation.</div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Co-curricular Activities -->
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <span class="timeline-badge warning">Engagement</span>
+                                <span class="timeline-date"><i class="fa-solid fa-users"></i> Co-Curriculars</span>
+                                <h3>Industry & Community Events</h3>
+                                <ul class="engagement-list">
+                                    <li>
+                                        <div class="eng-header">
+                                            <strong>India Mobile Congress (IMC) 2025</strong>
+                                            <span class="eng-location">New Delhi</span>
+                                        </div>
+                                        <p class="eng-desc">Explored bleeding-edge solutions in AI, 5G architectures, and cloud networking. Engaged directly with industry speakers and tech startup booths.</p>
+                                    </li>
+                                    <li>
+                                        <div class="eng-header">
+                                            <strong>GDG Open Source Workshop</strong>
+                                            <span class="eng-location">GLA University</span>
+                                        </div>
+                                        <p class="eng-desc">Participated in a workshop organized by Google Developer Group (GDG) on Campus, diving deep into Git collaboration, pull request workflows, and contributing to open-source software repositories.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Recent Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: AI Invoice Generator -->
+                    <div class="project-card glass-card scroll-reveal" id="project-invoice">
+                        <div class="project-img-placeholder">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-robot"></i></div>
+                            <span class="project-type-tag">Team Project</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">AI Invoice Generator</h3>
+                            <p class="project-description">
+                                A web application that integrates AI capabilities to automatically generate and format client invoices based on natural language inputs or raw billing data.
+                            </p>
+                            <ul class="project-highlights-list">
+                                <li>Designed REST APIs for secure billing transactions and structured schema operations.</li>
+                                <li>Managed backend logic for data storage and invoice templates utilizing MongoDB.</li>
+                                <li>Ensured optimized and reliable data synchronization between frontend client pages and node server.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">Express.js</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">AI APIs</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Sandeepkumar9927" target="_blank" rel="noopener" class="btn btn-sm btn-primary" id="btn-project-invoice-github">
+                                    <i class="fa-brands fa-github"></i> View Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: The Hungry Table -->
+                    <div class="project-card glass-card scroll-reveal" id="project-hungrytable">
+                        <div class="project-img-placeholder">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-utensils"></i></div>
+                            <span class="project-type-tag">Independent Project</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">The Hungry Table</h3>
+                            <p class="project-description">
+                                A restaurant search and reservation landing portal created during the industrial training experience at GLA University. Demonstrates clean UI design principles.
+                            </p>
+                            <ul class="project-highlights-list">
+                                <li>Crafted structured web layouts using HTML5 and responsive modern CSS rules.</li>
+                                <li>Implemented client-side interactivity, search sorting, and seat check validations using Vanilla JS.</li>
+                                <li>Created custom navigation flows and smooth grid items presentation.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tech-badge">HTML5</span>
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Sandeepkumar9927" target="_blank" rel="noopener" class="btn btn-sm btn-primary" id="btn-project-hungry-github">
+                                    <i class="fa-brands fa-github"></i> View Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Contact</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info details -->
+                    <div class="contact-info-column scroll-reveal">
+                        <h3 class="contact-subheading">Let's build something together!</h3>
+                        <p class="contact-intro-text">
+                            I'm currently looking for developer internships and backend engineering roles. If you have a question, a project proposal, or just want to say hi, feel free to reach out using the contact information or the form.
+                        </p>
+                        
+                        <div class="contact-details-cards">
+                            <div class="contact-detail-card glass-card">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-content">
+                                    <h4>Email Address</h4>
+                                    <p><a href="mailto:sandeep.kumar_cs23@gla.ac.in" id="contact-email-link">sandeep.kumar_cs23@gla.ac.in</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card glass-card">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-content">
+                                    <h4>Phone Number</h4>
+                                    <p><a href="tel:+916395533016" id="contact-phone-link">+91 63955 33016</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card glass-card">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <h4>Current Location</h4>
+                                    <p>Agra, Uttar Pradesh, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-column scroll-reveal">
+                        <form class="contact-form glass-card" id="portfolio-contact-form">
+                            <input type="hidden" name="access_key" value="be38ae41-a348-46f5-b815-a338db91552e">
+                            <input type="hidden" name="subject" value="New Portfolio Contact Message">
+                            <input type="hidden" name="from_name" value="Sandeep Portfolio">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Full Name</label>
+                                    <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address</label>
+                                    <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Subject</label>
+                                <input type="text" id="contact-subject" name="subject" placeholder="Project Discussion" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Your Message</label>
+                                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="btn-submit-contact-form">
+                                Send Message <i class="fa-solid fa-paper-plane icon-right"></i>
+                            </button>
+                            <div class="form-feedback-message" id="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Sandeep<span class="logo-accent"> /&gt;</span>
+                </a>
+                <p>CS Undergrad & Full-Stack Developer</p>
+            </div>
+            
+            <div class="footer-links">
+                <ul class="footer-nav">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/sandeep-kumar-2b46282b4/" target="_blank" rel="noopener" class="footer-social-link" id="footer-link-linkedin" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/Sandeepkumar9927" target="_blank" rel="noopener" class="footer-social-link" id="footer-link-github" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:sandeep.kumar_cs23@gla.ac.in" class="footer-social-link" id="footer-link-email" aria-label="Send Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 Sandeep Kumar. All rights reserved.</p>
+                <p class="declaration-text">Declared as true & correct to the best of my knowledge.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="btn-scroll-top" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
